@@ -1,0 +1,31 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"  # only this computer can open it
+showEmailPrompt = false
+enableStaticServing = true  # serves the font files in src/dashboard/static
+
+[theme]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#0c1117"
+secondaryBackgroundColor = "#131a22"
+textColor = "#eef2f6"
+borderColor = "#26313d"
+baseRadius = "0.6rem"
+font = "Figtree, sans-serif"
+headingFont = "Saira, sans-serif"
+headingFontWeights = [700, 600, 600]
+headingFontSizes = ["2.6rem", "1.5rem", "1.2rem"]
+metricValueFontSize = "2.4rem"
+
+[[theme.fontFaces]]
+family = "Figtree"
+url = "app/static/Figtree.ttf"
+weight = "300 900"
+
+[[theme.fontFaces]]
+family = "Saira"
+url = "app/static/Saira.ttf"
+weight = "100 900"
