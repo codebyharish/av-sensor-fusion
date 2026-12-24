@@ -1,0 +1,38 @@
+# Data (nuScenes must never be committed)
+data/*
+!data/.gitkeep
+*.pcd
+*.pcd.bin
+*.parquet
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.joblib
+
+# Credentials
+.env
+*.key
+.streamlit/secrets.toml
+
+# Python and tools
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Spark leftovers
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Editor / OS / local settings
+.vscode/
+.idea/
+Thumbs.db
+
+# Windows helper files for Spark (downloaded, not ours)
+tools/

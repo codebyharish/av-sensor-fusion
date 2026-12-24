@@ -1,0 +1,7 @@
+{
+  "match_distance_m": 4.0,
+  "camera_weight": 0.7,
+  "radar_margin_m": 0.5,
+  "radar_bonus": 0.1,
+  "radar_velocity_weight": 0.5
+}

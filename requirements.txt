@@ -1,0 +1,23 @@
+# CPU environment: Spark, fusion, evaluation, dashboard.
+# Python 3.12, Java 17 or 21.
+
+# Data access and official metrics (needs numpy below 2)
+nuscenes-devkit==1.2.0
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+matplotlib==3.11.2
+
+# Big data
+pyspark==4.3.0
+pyarrow==25.0.1  # 26+ needs numpy 2
+pandas==2.3.3
+
+# Learned rescoring model (Phase 8); also a devkit dependency
+scikit-learn==1.10.0
+
+# Dashboard
+streamlit==1.69.0
+plotly==7.3.0
+
+# Tests
+pytest==9.2.0

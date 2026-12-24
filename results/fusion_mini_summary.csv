@@ -1,0 +1,7 @@
+setup,scenes,samples,boxes
+camera,10,404,73605
+lidar,10,404,36711
+camera+lidar,10,404,92056
+camera+radar,10,404,73605
+lidar+radar,10,404,36711
+camera+lidar+radar,10,404,92056

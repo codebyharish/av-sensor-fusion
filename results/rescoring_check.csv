@@ -1,0 +1,3 @@
+scores,scenes,frames,classes,mAP,NDS,mAVE,mATE
+rules,50,2006,10,0.5897,0.6665,0.2422,0.3253
+learned,50,2006,10,0.6147,0.6798,0.2587,0.3251
