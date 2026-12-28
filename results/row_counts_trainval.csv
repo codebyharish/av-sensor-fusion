@@ -1,0 +1,3 @@
+dataset,table,devkit_rows,parquet_rows,match
+trainval,samples,34149,34149,True
+trainval,annotations,1166187,1166187,True

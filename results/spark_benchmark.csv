@@ -1,0 +1,17 @@
+test,tool,cores,scenes,points,seconds
+data size,pandas,,1,1354112,0.078
+data size,Plain Python,,1,1354112,0.445
+data size,pandas,,2,2743040,0.164
+data size,Plain Python,,2,2743040,0.878
+data size,pandas,,5,7012832,0.427
+data size,Plain Python,,5,7012832,2.261
+data size,pandas,,10,14026208,0.856
+data size,Plain Python,,10,14026208,4.573
+cores,Spark,1,10,14026208,1.048
+cores,Spark,2,10,14026208,0.599
+cores,Spark,4,10,14026208,0.524
+cores,Spark,8,10,14026208,0.416
+data size,Spark,8,1,1354112,0.23
+data size,Spark,8,2,2743040,0.24
+data size,Spark,8,5,7012832,0.288
+data size,Spark,8,10,14026208,0.4

@@ -1,0 +1,5 @@
+dataset,table,devkit_rows,parquet_rows,match
+mini,samples,404,404,True
+mini,annotations,18538,18538,True
+mini,lidar,14026208,14026208,True
+mini,radar,79519,79519,True
