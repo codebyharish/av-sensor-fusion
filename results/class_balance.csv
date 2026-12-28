@@ -1,0 +1,11 @@
+detection_class,labels,scenes
+car,493322,847
+pedestrian,220194,778
+barrier,152087,370
+traffic_cone,97959,565
+truck,88519,699
+trailer,24860,268
+bus,16321,383
+construction_vehicle,14671,297
+motorcycle,12617,350
+bicycle,11859,348
